@@ -89,6 +89,10 @@ Use MCP over streamable HTTP with the endpoint above. With an API key, send the 
 
 More prompts: [examples/prompts.md](examples/prompts.md).
 
+## Glama
+
+JobSweep is listed on Glama: https://glama.ai/mcp/connectors/works.jobsweep/job-sweep. There you can see the tools and try the server before adding it to your client.
+
 ## REST API
 
 The same index is available over plain HTTP: https://jobsweep.works/api. The free tier works without a key.
