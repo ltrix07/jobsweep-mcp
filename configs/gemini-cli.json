@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "jobsweep": { "httpUrl": "https://jobsweep.works/mcp" }
+  }
+}

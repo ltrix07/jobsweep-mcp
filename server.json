@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "works.jobsweep/jobsweep",
+  "title": "JobSweep",
+  "description": "Search 3.6M open jobs from 99,000+ company career sites, linked to the original. Free tier.",
+  "version": "1.2.0",
+  "websiteUrl": "https://jobsweep.works/agents",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jobsweep.works/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. Bearer <JobSweep API key> for a paid plan's limits; without it tool calls are limited to 50 a day and 10 a minute per IP (rejected requests are not counted). A free key by email (200 a day): https://jobsweep.works/api/key; paid plans: https://jobsweep.works/pricing",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

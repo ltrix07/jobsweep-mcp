@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jobsweep": {
+      "url": "https://jobsweep.works/mcp",
+      "headers": { "Authorization": "Bearer YOUR_JOBSWEEP_API_KEY" }
+    }
+  }
+}
