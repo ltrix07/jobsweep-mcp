@@ -1,0 +1,15 @@
+{
+  "name": "jobsweep",
+  "displayName": "JobSweep",
+  "version": "1.2.0",
+  "description": "Search 3.6M open jobs from 99,000+ company career sites, deduplicated, with links to the original postings. Check whether a job link is still open and find companies that are hiring.",
+  "author": {
+    "name": "JobSweep",
+    "email": "support@jobsweep.works"
+  },
+  "homepage": "https://jobsweep.works",
+  "repository": "https://github.com/ltrix07/jobsweep-mcp",
+  "license": "MIT",
+  "keywords": ["jobs", "job-search", "careers", "hiring", "recruiting", "mcp"],
+  "logo": "assets/logo.png"
+}

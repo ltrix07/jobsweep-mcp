@@ -89,6 +89,10 @@ Use MCP over streamable HTTP with the endpoint above. With an API key, send the 
 
 More prompts: [examples/prompts.md](examples/prompts.md).
 
+## Cursor plugin
+
+This repository is also a Cursor plugin: `.cursor-plugin/plugin.json` adds the JobSweep MCP server (`mcp.json`) and a `job-search` skill that tells the agent which tool to call.
+
 ## Glama
 
 JobSweep is listed on Glama: https://glama.ai/mcp/connectors/works.jobsweep/job-sweep. There you can see the tools and try the server before adding it to your client.
