@@ -8,7 +8,7 @@ Search 3.6 million open jobs from 100,000+ company career sites from your AI ass
 - Paid plans for more: https://jobsweep.works/pricing
 - Registry name: `works.jobsweep/jobsweep` in the [official MCP Registry](https://registry.modelcontextprotocol.io)
 
-This repository holds connection configs and example prompts. The server itself is hosted by JobSweep; its code is not here.
+This repository holds connection configs, example prompts and a standalone stdio server (`src/jobsweep_mcp`) built on the public REST API, see [Run locally](#run-locally-stdio). The hosted server at `/mcp` is separate and its code is not here.
 
 ## Tools
 
@@ -99,13 +99,50 @@ More prompts: [examples/prompts.md](examples/prompts.md).
 
 This repository is also a Cursor plugin: `.cursor-plugin/plugin.json` adds the JobSweep MCP server (`mcp.json`) and a `job-search` skill that tells the agent which tool to call.
 
-## Docker
+## Run locally (stdio)
 
-For clients that only run local stdio servers, the `Dockerfile` builds a small bridge to the hosted server:
+The hosted endpoint above is the recommended way. For clients that only run local stdio servers, this repository also contains a small Python MCP server that calls the public REST API (https://jobsweep.works/api/v1). It offers `search_jobs`, `get_job`, `check_job_link`, `search_companies`, `index_stats` and `get_coverage`.
+
+```sh
+uvx --from git+https://github.com/ltrix07/jobsweep-mcp jobsweep-mcp
+```
+
+Claude Desktop (`claude_desktop_config.json`):
+
+```json
+{
+  "mcpServers": {
+    "jobsweep": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/ltrix07/jobsweep-mcp", "jobsweep-mcp"],
+      "env": { "JOBSWEEP_API_KEY": "optional-free-key" }
+    }
+  }
+}
+```
+
+Environment variables:
+
+| Variable | Meaning |
+|---|---|
+| `JOBSWEEP_API_KEY` | Optional. Sent as `Authorization: Bearer`. Free key: https://jobsweep.works/api/key |
+| `JOBSWEEP_BASE_URL` | Optional. Default `https://jobsweep.works` |
+
+Without a key 50 requests a day are allowed per IP address. When the limit is reached the tool returns an error that points to the free key.
+
+## Docker
 
 ```bash
 docker build -t jobsweep-mcp .
-docker run -i --rm jobsweep-mcp
+docker run -i --rm -e JOBSWEEP_API_KEY jobsweep-mcp
+```
+
+The image runs the stdio server above; it needs no network access to start.
+
+## Development
+
+```bash
+uv run --with pytest --with . pytest
 ```
 
 ## Glama

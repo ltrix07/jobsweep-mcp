@@ -2,7 +2,7 @@
   "name": "jobsweep",
   "displayName": "JobSweep",
   "version": "1.2.0",
-  "description": "Search 3.6M open jobs from 99,000+ company career sites, deduplicated, with links to the original postings. Check whether a job link is still open and find companies that are hiring.",
+  "description": "Search 3.6M open jobs from 100,000+ company career sites, deduplicated, with links to the original postings. Check whether a job link is still open and find companies that are hiring.",
   "author": {
     "name": "JobSweep",
     "email": "support@jobsweep.works"

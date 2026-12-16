@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "jobsweep-mcp"
+dynamic = ["version"]
+description = "Stdio MCP server for JobSweep: search open jobs from 100,000+ company career sites through the public REST API."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.2,<2", "httpx>=0.27"]
+keywords = ["mcp", "jobs", "job-search", "careers"]
+
+[project.urls]
+Homepage = "https://jobsweep.works"
+Repository = "https://github.com/ltrix07/jobsweep-mcp"
+
+[project.scripts]
+jobsweep-mcp = "jobsweep_mcp.server:main"
+
+[tool.hatch.version]
+path = "src/jobsweep_mcp/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/jobsweep_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
