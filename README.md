@@ -1,6 +1,6 @@
 # JobSweep MCP server
 
-Search 3.6 million open jobs from 99,000+ company career sites from your AI assistant. Duplicate postings are merged into one job, every result links to the original posting, and a job closes only when its source stops listing it.
+Search 3.6 million open jobs from 100,000+ company career sites from your AI assistant. Duplicate postings are merged into one job, every result links to the original posting, and a job closes only when its source stops listing it.
 
 - Endpoint: `https://jobsweep.works/mcp` (MCP over streamable HTTP)
 - No account needed: 50 requests a day and 10 a minute per IP address. Calls that fail are not counted.
@@ -61,7 +61,13 @@ Add to `.vscode/mcp.json`. See [configs/vscode.json](configs/vscode.json).
 
 ### Gemini CLI
 
-Add to `~/.gemini/settings.json`. See [configs/gemini-cli.json](configs/gemini-cli.json).
+Install it as an extension:
+
+```sh
+gemini extensions install https://github.com/ltrix07/jobsweep-mcp
+```
+
+Or add to `~/.gemini/settings.json`. See [configs/gemini-cli.json](configs/gemini-cli.json).
 
 ```json
 {

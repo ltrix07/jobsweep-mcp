@@ -1,0 +1,10 @@
+{
+  "name": "jobsweep",
+  "version": "1.0.0",
+  "description": "Search 3.6M open jobs from 100,000+ company career sites, deduplicated, with links to the original posting.",
+  "mcpServers": {
+    "jobsweep": {
+      "httpUrl": "https://jobsweep.works/mcp"
+    }
+  }
+}
