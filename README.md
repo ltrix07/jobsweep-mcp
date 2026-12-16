@@ -147,7 +147,7 @@ uv run --with pytest --with . pytest
 
 ## Glama
 
-JobSweep is listed on Glama: https://glama.ai/mcp/connectors/works.jobsweep/job-sweep. There you can see the tools and try the server before adding it to your client.
+JobSweep is listed on Glama: https://glama.ai/mcp/connectors/works.jobsweep/jobsweep. There you can see the tools and try the server before adding it to your client.
 
 ## REST API
 
