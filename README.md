@@ -1,11 +1,12 @@
 # JobSweep MCP server
 
-Search 3.6 million open jobs from 100,000+ company career sites from your AI assistant. Duplicate postings are merged into one job, every result links to the original posting, and a job closes only when its source stops listing it.
+Let Claude, ChatGPT, Cursor or any MCP client search open jobs on employers' own career sites. Over 3 million jobs from 100,000+ sites, duplicates merged, each linked to the original posting. Add one URL; no account needed.
 
 - Endpoint: `https://jobsweep.works/mcp` (MCP over streamable HTTP)
 - No account needed: 50 requests a day and 10 a minute per IP address. Calls that fail are not counted.
 - A free API key by email gives 200 requests a day: https://jobsweep.works/api/key
 - Paid plans for more: https://jobsweep.works/pricing
+- How it compares with other ways to give an assistant job data: https://jobsweep.works/answers/mcp-server-for-jobs
 - Registry name: `works.jobsweep/jobsweep` in the [official MCP Registry](https://registry.modelcontextprotocol.io)
 
 This repository holds connection configs, example prompts and a standalone stdio server (`src/jobsweep_mcp`) built on the public REST API, see [Run locally](#run-locally-stdio). The hosted server at `/mcp` is separate and its code is not here.

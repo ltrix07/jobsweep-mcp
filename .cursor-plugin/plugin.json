@@ -2,7 +2,7 @@
   "name": "jobsweep",
   "displayName": "JobSweep",
   "version": "1.2.0",
-  "description": "Search 3.6M open jobs from 100,000+ company career sites, deduplicated, with links to the original postings. Check whether a job link is still open and find companies that are hiring.",
+  "description": "Remote MCP server for job search: over 3 million open jobs from company career sites, for Claude, ChatGPT and Cursor.",
   "author": {
     "name": "JobSweep",
     "email": "support@jobsweep.works"

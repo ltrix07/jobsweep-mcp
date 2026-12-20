@@ -1,7 +1,7 @@
 {
   "name": "jobsweep",
   "version": "1.0.0",
-  "description": "Search 3.6M open jobs from 100,000+ company career sites, deduplicated, with links to the original posting.",
+  "description": "Remote MCP server for job search: over 3 million open jobs from company career sites, for Claude, ChatGPT and Cursor.",
   "mcpServers": {
     "jobsweep": {
       "httpUrl": "https://jobsweep.works/mcp"
