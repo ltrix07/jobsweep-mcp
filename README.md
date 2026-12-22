@@ -90,6 +90,7 @@ Use MCP over streamable HTTP with the endpoint above. With an API key, send the 
 
 - "Here is my CV. Find open jobs that match it and list the ones posted this week."
 - "Find remote Python backend jobs posted this week and list the ones that show a salary."
+- "Find part-time cashier jobs near Houston paying $15 an hour or more."
 - "Is this job link still open? <paste a link>"
 - "Which companies hiring nurses in Berlin have the most open jobs?"
 - "Send me a daily email with new remote data engineering jobs in Canada."

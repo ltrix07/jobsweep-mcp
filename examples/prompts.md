@@ -5,6 +5,7 @@
 - Find remote Python backend jobs posted this week and list the ones that show a salary.
 - Show me part-time or internship data jobs in Canada and summarise the top three.
 - Find warehouse, cashier or welder jobs near Houston, Texas, posted in the last 3 days.
+- Find part-time cashier jobs near Houston paying $15 an hour or more. (Hourly pay is compared as a year at 2,080 hours, so $15/hour is min_salary 31200.)
 
 ## Checking a posting
 - Is this job link still open? <paste a link>
